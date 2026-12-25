@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/horacioparisotto/ai-security-camera-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/horacioparisotto/ai-security-camera-patterns/actions/workflows/ci.yml)
 
-Patterns from **[OurBlock.io](https://ourblock.io)**, a 24/7 AI camera-security platform I built end to end as solo founder, live in production on a rural property. Every motion event lights up the guard cabin within a second; a vision model separates real threats from false positives, describes each event in one sentence read aloud in Spanish, and escalates people and vehicles to a critical alert.
+Patterns from **[OurBlock.io](https://ourblock.io)**, a 24/7 AI camera-security platform I built end to end as solo founder, in a live pilot on a rural property. Every motion event lights up the guard cabin within a second; a vision model separates real threats from false positives, describes each event in one sentence read aloud in Spanish, and escalates people and vehicles to a critical alert.
 
 > **Rewritten from scratch.** OurBlock is my own product, but its source stays private because it protects a real property. These are simplified versions of its core patterns, with the AI providers, FFmpeg and storage behind small interfaces so the tests run anywhere. Semantic search runs on real SQLite with sqlite-vec.
 
