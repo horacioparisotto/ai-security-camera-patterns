@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/horacioparisotto/ai-security-camera-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/horacioparisotto/ai-security-camera-patterns/actions/workflows/ci.yml)
 
+![ai-security-camera-patterns: OurBlock.io AI camera security, 94% lower AI cost per analyzed frame.](docs/banner.png)
+
 Patterns from **[OurBlock.io](https://ourblock.io)**, a 24/7 AI camera-security platform I built end to end as solo founder, in a live pilot on a rural property. Every motion event lights up the guard cabin within a second; a vision model separates real threats from false positives, describes each event in one sentence read aloud in Spanish, and escalates people and vehicles to a critical alert.
 
 > **Rewritten from scratch.** OurBlock is my own product, but its source stays private because it protects a real property. These are simplified versions of its core patterns, with the AI providers, FFmpeg and storage behind small interfaces so the tests run anywhere. Semantic search runs on real SQLite with sqlite-vec.
@@ -12,6 +14,8 @@ Full case study: [horacioparisotto.com](https://www.horacioparisotto.com/)
 ```bash
 npm ci && npm test
 ```
+
+![Every test passing locally; the same suite runs in CI on each push.](docs/tests.png)
 
 ## Patterns
 
